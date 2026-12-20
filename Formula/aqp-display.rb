@@ -3,17 +3,17 @@
 class AqpDisplay < Formula
   desc "HiDPI scaling and monitor input switching for Apple Silicon Macs"
   homepage "https://github.com/PedValme/aqp-display"
-  url "https://github.com/PedValme/aqp-display/releases/download/v0.1.1/aqp-display-cli-arm64.tar.gz"
-  version "0.1.1"
-  sha256 "501f122dfec2797128c6d0dcb4d894abfa0956b0bae4ffee28cbf3be58e22344"
+  url "https://github.com/PedValme/aqp-display/releases/download/v0.1.2/aqp-display-cli-arm64.tar.gz"
+  version "0.1.2"
+  sha256 "e10620ebdcb45148c9b23a9ee8b0d2b73b8b0566392a8ede3c87d0e1bcaa53bc"
   license "MIT"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
   resource "app" do
-    url "https://github.com/PedValme/aqp-display/releases/download/v0.1.1/AQP-Display-app-arm64.tar.gz"
-    sha256 "b44aa87cccc344835068074f08fa3ef1e7c6f4b64a147b6528afe8f9b6029831"
+    url "https://github.com/PedValme/aqp-display/releases/download/v0.1.2/AQP-Display-app-arm64.tar.gz"
+    sha256 "4538bf86a9d3f22bad154de4ceaa76460528ad6218e59af15e2293a5bfb5197a"
   end
 
   def install
