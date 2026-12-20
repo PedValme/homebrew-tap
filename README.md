@@ -1,6 +1,15 @@
 # PedValme's Homebrew tap
 
-Homebrew casks for apps by [PedValme](https://github.com/PedValme).
+Homebrew formulas for apps by [PedValme](https://github.com/PedValme).
 
-[AQP Display](https://github.com/PedValme/aqp-display), a HiDPI scaler and monitor input switcher for Apple Silicon
-Macs, will be available here with its first packaged release.
+## AQP Display
+
+[AQP Display](https://github.com/PedValme/aqp-display) is a HiDPI scaler and monitor input switcher for Apple Silicon
+Macs: a menu-bar app and a CLI.
+
+```sh
+brew install pedvalme/tap/aqp-display
+```
+
+This installs the CLI and keeps the app in Homebrew's folder; `brew info aqp-display` shows how to put it in
+Applications. The [one-command installer](https://github.com/PedValme/aqp-display#install) installs and updates both.
