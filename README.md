@@ -13,3 +13,6 @@ brew install pedvalme/tap/aqp-display
 
 This installs the CLI and keeps the app in Homebrew's folder; `brew info aqp-display` shows how to put it in
 Applications. The [one-command installer](https://github.com/PedValme/aqp-display#install) installs and updates both.
+
+## Problems
+Report them in [AQP Display's issues](https://github.com/PedValme/aqp-display/issues), formula and installation included.
